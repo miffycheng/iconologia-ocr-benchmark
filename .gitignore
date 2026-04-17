@@ -1,0 +1,8 @@
+cat > .gitignore << 'EOF'
+images/
+PDF/
+*.zip
+__pycache__/
+.venv/
+*.pyc
+EOF
